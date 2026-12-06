@@ -4,7 +4,7 @@ Final-year Computer Science student (Big Data & Data Analysis track) at ISIMS, S
 
 **Projects**
 
-- **[sign-detection](https://github.com/yessin-hamdi/sign-detection)**: two-stage traffic sign pipeline. A YOLO26n detector finds signs in road scenes, then my own CNN identifies them, with an "unknown" rule instead of guessing. Raising the input resolution took small-sign recall from 0.77 to 0.99; on the test set the pipeline names 91% of signs correctly and shows no wrong sign.
+- **[sign-detection](https://github.com/yessin-hamdi/sign-detection)**: two-stage traffic sign pipeline. A YOLO26n detector finds signs in road scenes, then my own CNN identifies them, with an "unknown" rule instead of guessing. Raising the input resolution took small-sign recall from 0.77 to 0.99; on the test set the pipeline names 91% of signs correctly and never mislabels a real sign.
 - **[traffic-sign-classifier](https://github.com/yessin-hamdi/traffic-sign-classifier)**: CNN built from scratch for 43-class sign classification (GTSRB), with step-by-step regularisation and error analysis. It is the second stage of sign-detection.
 - **[racing-line-optimizer](https://github.com/yessin-hamdi/racing-line-optimizer)**: minimum-curvature racing line on real F1 track data, solved as a bounded optimisation problem with an analytic gradient, plus a simple speed model to estimate lap time.
 
@@ -15,6 +15,6 @@ Final-year Computer Science student (Big Data & Data Analysis track) at ISIMS, S
 
 **Tools:** Python · PyTorch · Ultralytics YOLO · NumPy / SciPy / pandas · SQL & MongoDB · Git
 
-**Languages:** Arabic · French (C1) · English (C1, IELTS 8.5)
+**Languages:** Arabic · French (C1) · English (C2, IELTS 8.5)
 
 [LinkedIn](https://www.linkedin.com/in/yessin-hamdi/)
