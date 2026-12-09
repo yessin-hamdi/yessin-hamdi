@@ -7,7 +7,8 @@ Final-year Computer Science student (Big Data & Data Analysis track) at ISIMS, S
 - **[sign-detection](https://github.com/yessin-hamdi/sign-detection)**: two-stage traffic sign pipeline. A YOLO26n detector finds signs in road scenes, then my own CNN identifies them, with an "unknown" rule instead of guessing. Raising the input resolution took small-sign recall from 0.77 to 0.99; on the test set the pipeline names 91% of signs correctly and never mislabels a real sign.
    [Demo video](https://youtu.be/n62Rn03JEAs) · [Report](https://github.com/yessin-hamdi/sign-detection/blob/main/report/traffic_sign_report.pdf)
 - **[traffic-sign-classifier](https://github.com/yessin-hamdi/traffic-sign-classifier)**: CNN built from scratch for 43-class sign classification (GTSRB), with step-by-step regularisation and error analysis. It is the second stage of sign-detection.
-- **[racing-line-optimizer](https://github.com/yessin-hamdi/racing-line-optimizer)**: minimum-curvature racing line on real F1 track data, solved as a bounded optimisation problem with an analytic gradient, plus a simple speed model to estimate lap time.
+-- **[racing-line-optimizer](https://github.com/yessin-hamdi/racing-line-optimizer)**: minimum-curvature racing line on real circuits, solved as a convex quadratic problem, plus a simple speed model to estimate lap time. On five circuits the line is 7–13% faster than the centerline; comparing with TUM's reference lines showed exactly where my cost function underweights tight corners.
+   [Demo video](https://youtu.be/XqIZ9ilR01U) · [Report](https://github.com/yessin-hamdi/racing-line-optimizer/blob/main/report/racing_line_report_en.pdf)
 
 **Now**
 
